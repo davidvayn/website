@@ -73,6 +73,8 @@ export default defineConfig({
   /* Run your local dev server before starting the tests */
   webServer: {
     command: 'npm run dev',
+    // Streaming tests stub the API; other UI tests must not spend live quota.
+    env: { GEMINI_API_KEY: '' },
     url: 'http://localhost:3000',
     reuseExistingServer: !process.env.CI,
   },

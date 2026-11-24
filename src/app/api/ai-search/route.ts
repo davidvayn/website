@@ -64,7 +64,8 @@ export async function POST(request: Request) {
     );
   }
 
-  const ai = new GoogleGenAI({ apiKey });
+  // Keep the existing API version explicit: SDK 3 defaults to v1.
+  const ai = new GoogleGenAI({ apiKey, httpOptions: { apiVersion: "v1beta" } });
 
   let geminiStream;
   try {

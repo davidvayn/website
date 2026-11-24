@@ -57,7 +57,7 @@ export default function OrganicResult({
         )}
         <button
           onClick={() => setExpanded(!expanded)}
-          className="ml-2 p-1 rounded-full opacity-0 group-hover:opacity-100 hover:bg-[var(--hover-bg)] transition-opacity"
+          className="ml-2 p-1 rounded-full opacity-100 sm:opacity-0 sm:group-hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 hover:bg-[var(--hover-bg)] transition-opacity"
           aria-label={expanded ? "Collapse details" : "Expand details"}
           style={{ color: "var(--text-secondary)" }}
         >
